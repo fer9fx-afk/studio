@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "solid-snake",
+      "description": "Portrait of Solid Snake",
+      "imageUrl": "https://images.unsplash.com/photo-1549831243-a69a0b3d39e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzb2xkaWVyJTIwc3RlYWx0aHxlbnwwfHx8fDE3NjEzMTc5NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soldier stealth"
+    },
+    {
+      "id": "big-boss",
+      "description": "Portrait of Big Boss",
+      "imageUrl": "https://images.unsplash.com/photo-1727287595788-a811db740858?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2xkaWVyJTIwZXllcGF0Y2h8ZW58MHx8fHwxNzYxMzE3OTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soldier eyepatch"
+    },
+    {
+      "id": "ocelot",
+      "description": "Portrait of Revolver Ocelot",
+      "imageUrl": "https://images.unsplash.com/photo-1548178414-5d8d2a48cc0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBjb3dib3l8ZW58MHx8fHwxNzYxMzE3OTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man cowboy"
+    },
+    {
+      "id": "meme1",
+      "description": "A Metal Gear meme",
+      "imageUrl": "https://images.unsplash.com/photo-1565551223391-be988013ee6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmdW5ueSUyMG1lbWV8ZW58MHx8fHwxNzYxMzA2NjkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "funny meme"
+    },
+    {
+      "id": "meme2",
+      "description": "Another Metal Gear meme",
+      "imageUrl": "https://images.unsplash.com/photo-1624137527136-66e631bdaa0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXJkYm9hcmQlMjBib3h8ZW58MHx8fHwxNzYxMzAyNjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cardboard box"
+    },
+    {
+      "id": "meme3",
+      "description": "Third Metal Gear meme",
+      "imageUrl": "https://images.unsplash.com/photo-1689852500942-3a705d709342?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxuYW5vbWFjaGluZXMlMjBzb258ZW58MHx8fHwxNzYxMzE3OTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nanomachines son"
+    },
+    {
+      "id": "meme4",
+      "description": "Fourth Metal Gear meme",
+      "imageUrl": "https://picsum.photos/seed/meme4/600/450",
+      "imageHint": "kept you waiting"
+    },
+    {
+      "id": "hero-background",
+      "description": "A stealthy, high-tech background image for the hero section",
+      "imageUrl": "https://images.unsplash.com/photo-1632893037520-7c223d9495f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkYXJrJTIwdGVjaG5vbG9neXxlbnwwfHx8fDE3NjEzMTc5NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark technology"
+    }
+  ]
 }
