@@ -9,8 +9,11 @@ export function MemeGallery() {
         if (!meme.image) return null;
         
         const urlParts = meme.image.imageUrl.split('/');
-        const width = parseInt(urlParts[urlParts.length - 2] || '400');
-        const height = parseInt(urlParts[urlParts.length - 1] || '400');
+        const widthStr = urlParts[urlParts.length - 2];
+        const heightStr = urlParts[urlParts.length - 1];
+
+        const width = widthStr && !isNaN(parseInt(widthStr)) ? parseInt(widthStr) : 400;
+        const height = heightStr && !isNaN(parseInt(heightStr)) ? parseInt(heightStr) : 400;
         
         return (
           <Card key={meme.id} className="overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-2xl">
